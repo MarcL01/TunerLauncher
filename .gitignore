@@ -1,0 +1,20 @@
+# Build output
+/target/
+
+# Vendor installers and anything extracted from them must never be committed.
+# Keep them in a private folder outside the repo and point TL_VENDOR_INSTALLERS
+# at it (see README.md).
+/vendor-installers/
+*.exe
+*.msi
+*.msp
+*.cab
+*.7z
+*.dll
+*.sys
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp

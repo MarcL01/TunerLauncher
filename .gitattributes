@@ -1,0 +1,5 @@
+# Normalize text files to LF in the repository.
+* text=auto eol=lf
+
+# Shell scripts must stay LF so they run on macOS and in CI.
+*.sh text eol=lf

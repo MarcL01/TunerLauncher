@@ -1,0 +1,29 @@
+[package]
+name = "tl-unpack"
+description = "Static readers for Windows installer formats (Advanced Installer, MSI, cabinet, 7z, Inno Setup)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+crc32fast.workspace = true
+lzma-rust2.workspace = true
+miniz_oxide.workspace = true
+msi.workspace = true
+object.workspace = true
+sevenz-rust2.workspace = true
+sha1.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+# Encoders are only needed to build synthetic fixtures in tests.
+cab.workspace = true
+lzma-rust2 = { workspace = true, features = ["encoder"] }
+sevenz-rust2 = { workspace = true, features = ["compress"] }
+tempfile.workspace = true
+
+[lints]
+workspace = true
